@@ -239,3 +239,5 @@ Bu proje açık kaynak kodlu olarak öğrenme amaçlı olarak geliştirilmiştir
 
 
 </div> 
+
+<!-- last-updated: 2026-12-31 00:31:46 -->
